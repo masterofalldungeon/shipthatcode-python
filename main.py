@@ -1,4 +1,4 @@
 l = int(input())
-h =int(input())
+h =float(input())
 
-print(f"{l*h}\n{2*(l+h)}")
+print(f"{l+h}\n{int(l+h)}\n{l} + {h} = {l+h}")
