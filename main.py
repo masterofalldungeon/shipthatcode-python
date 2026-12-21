@@ -1,4 +1,4 @@
-member = input()
-cardid = input()
-print("Member:", member)
-print(f"Card {cardid} belongs to {member}.")
+l = int(input())
+h =int(input())
+
+print(f"{l*h}\n{2*(l+h)}")
