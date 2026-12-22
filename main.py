@@ -1,2 +1,5 @@
 string = input()
-print(string[-1] + string[1:-1] +string[0])
+if len(string) < 2:
+    print(string)
+else:
+    print(string[-1] + string[1:-1] + string[0])
