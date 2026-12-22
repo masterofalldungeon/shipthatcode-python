@@ -1,11 +1,5 @@
 num = int(input())
-if num >= 90:
-    print("A")
-elif num >= 80:
-    print("B")
-elif num >= 70:
-    print("C")
-elif num >= 60:
-    print("D")
+if num %4 ==0 and num % 100 != 0 or num %400 ==0:
+    print("leap")
 else:
-    print("F")
+    print("not leap")
