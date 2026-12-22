@@ -1,5 +1,3 @@
 num = int(input())
-if num %4 ==0 and num % 100 != 0 or num %400 ==0:
-    print("leap")
-else:
-    print("not leap")
+for i in range(1,11):
+    print(f"{num} x {i} = {num *i}")
