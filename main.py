@@ -1,8 +1,5 @@
-total = 0
-while True:
-    num = int(input())
-    total += num
-    if num == 0:
-        break
-    
-print(total)
+num = int(input())
+for i in range(1,num+1):
+    for j in range(1, num+1):
+        print(i*j, end="")
+    print()
